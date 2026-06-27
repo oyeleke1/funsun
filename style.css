@@ -1,0 +1,73 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing:0 border-box 0;
+}
+.contact {
+    color: gainsboro;
+    background-color: red;
+}
+.h1{
+    background-color: gainsboro;
+font-size:30px;
+text-align: center;
+}
+
+* p {
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: bold;
+    text-align:center;
+} */
+/* * {
+    background-image: url('./image/oyeleke.jpg');
+    background-size: cover;
+    
+} */
+.footer {
+    text-align: center;
+    text-shadow: palegreen;
+    font-size: 30px;
+}
+
+.contact {
+    background-color:green;
+}
+.table{
+    align-content: center;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    border-bottom: collapse;
+    margin-bottom: 30px;
+    background-color: red;
+}
+
+table th td {
+    border:1px solid #000
+}
+
+ .phone{
+ font-size:  300px;
+ }
+
+ @media( max-width: 250px){
+    .phone {
+        font-size: 250px;
+    }
+ }
+
+  .phone{
+ font-size:  300px;
+ }
+
+ @media( max-width: 250px){
+    .phone {
+        font-size: 250px;
+    }
+ }
+
+ 
+ 
